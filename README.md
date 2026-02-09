@@ -74,4 +74,6 @@ This project was developed as part of a university coursework to demonstrate:
 
 ---
 ---
+## Project Report
+A detailed project report is available in PDF format: (Food-Ordering-System-Report.pdf)
 Developed by: **Lamis Alorini, Shwaa Alrashidi, Amsha Al-rashidi, Joud Al-hoshani, Nada Al-khiari, Waad Ali**
