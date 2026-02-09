@@ -1,17 +1,23 @@
-# Food Ordering System (Java)
+# 🍔 Food Ordering System (Java)
 
 A university project developed using Java that simulates a real-world online food ordering system with multiple user roles and database integration.
 
-## Project Overview
+---
+
+## 📋 Project Overview
 The Online Food Ordering System allows customers to browse restaurants, select dishes, add items to a cart, place orders, and track order status.  
 The system also supports restaurant owners in managing menus and orders, while administrators oversee users, restaurants, and system activities.
 
-## User Roles
+---
+
+## 👥 User Roles
 - **Customer**: Register, login, browse restaurants, place orders, make payments, track orders, and leave reviews.
 - **Restaurant**: Manage dishes and view customer orders.
 - **Admin**: Manage users, restaurants, and track all system orders.
 
-## Features
+---
+
+## ⭐ Features
 - User authentication (Login, Register, Forgot Password)
 - Role-based dashboards (Customer, Restaurant, Admin)
 - Restaurant and dish listing
@@ -21,29 +27,34 @@ The system also supports restaurant owners in managing menus and orders, while a
 - Customer reviews and ratings
 - Admin management system
 
-## Technologies Used
+---
+
+## 🛠 Technologies Used
 - Java (Swing)
 - MySQL
 - JDBC
 - NetBeans IDE
 
-## Project Structure 
+---
+
+## 🗂 Project Structure
+```bash
 FoodOrderingSystem/
 ├── src/
-│ └── foodorderingsystem/
-│ ├── LoginForm.java
-│ ├── RegisterForm.java
-│ ├── AdminDashboard.java
-│ ├── CustomerDashboard.java
-│ ├── RestaurantDashboard.java
-│ ├── CartForm.java
-│ ├── PaymentForm.java
-│ ├── OrderTrackingForm.java
-│ └── DatabaseConnection.java
-├── screenshots/
-└── Food-Ordering-System-Report.pdf
-
-## Database
+│   └── foodorderingsystem/
+│       ├── LoginForm.java
+│       ├── RegisterForm.java
+│       ├── AdminDashboard.java
+│       ├── CustomerDashboard.java
+│       ├── RestaurantDashboard.java
+│       ├── CartForm.java
+│       ├── PaymentForm.java
+│       ├── OrderTrackingForm.java
+│       └── DatabaseConnection.java
+├── Food-Ordering-System-Report.pdf
+└── README.md
+```
+## 🗄 Database
 The system uses a MySQL database named `FoodOrderingSystem` with tables for:
 - Users
 - Restaurants
@@ -54,18 +65,24 @@ The system uses a MySQL database named `FoodOrderingSystem` with tables for:
 - Reviews
 - Notifications
 
-## Exception Handling
+---
+
+## ⚠️ Exception Handling
 - Handles database connection errors using try-catch blocks
 - Validates user inputs (empty fields, email format, password strength)
 - Displays user-friendly error messages using dialog boxes
 
-## Testing and Validation
+---
+
+## ✅ Testing and Validation
 - Manual UI testing of all forms and system features
 - Database validation to ensure correct data insertion and updates
 - Error simulation for invalid login and registration attempts
 - Automatic order tracking refresh using timers
 
-## Purpose
+---
+
+## 🎯 Purpose
 This project was developed as part of a university coursework to demonstrate:
 - Object-Oriented Programming (OOP)
 - GUI development using Java Swing
@@ -73,7 +90,16 @@ This project was developed as part of a university coursework to demonstrate:
 - System design with multiple user roles
 
 ---
+
+## 📄 Project Report
+A detailed project report is available in PDF format: [📄 Food-Ordering-System-Report.pdf](Food-Ordering-System-Report.pdf)
+
 ---
-## Project Report
-A detailed project report is available in PDF format: (Food-Ordering-System-Report.pdf)
-Developed by: **Lamis Alorini, Shwaa Alrashidi, Amsha Al-rashidi, Joud Al-hoshani, Nada Al-khiari, Waad Ali**
+
+## 👨‍💻 Team Members
+- **Lamis Alorini**
+- **Waad Ali**
+- **Shwaa Alrashidi**
+- **Amsha Al-rashidi**
+- **Joud Al-hoshani**
+- **Nada Al-khiari**
